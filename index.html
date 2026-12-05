@@ -8,6 +8,62 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
     <style>
+        .award-highlight {
+    margin-top: 15px;
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.15);
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: 600;
+    color: #fff;
+    font-size: 1rem;
+            
+        .pickup-note {
+    background-color: #fff8e1;
+    border-left: 4px solid var(--secondary);
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-weight: 500;
+    line-height: 1.6;
+}    
+            .awards-section {
+    background-color: var(--white);
+    border-radius: 10px;
+    padding: 40px;
+    margin: 60px 0;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+.awards-section p {
+    margin-bottom: 25px;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.awards-gallery {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.award-image {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    margin: 0 auto;
+    display: block;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+@media (min-width: 768px) {
+    .awards-gallery {
+        grid-template-columns: 1fr 1fr;
+        align-items: start;
+    }
+}
         :root {
             --primary: #2E7D32;
             --primary-light: #4CAF50;
@@ -273,6 +329,9 @@
             <img src="logo.png" alt="Cafetaria Zheng Logo" class="logo">
             <h1>CAFETARIA ZHENG</h1>
             <p class="subtitle">De Chinese snackbar in Gulpen</p>
+            <div class="award-highlight">
+    Uitgeroepen tot "Beste Cafetaria van Limburg"
+            </div>
             <div class="social-icons">
                 <a href="https://www.instagram.com/cafetariazheng/" class="social-icon instagram" target="_blank" aria-label="Instagram">
                     <svg viewBox="0 0 24 24">
@@ -319,6 +378,7 @@
     }
 </style>
 
+        
 <div class="over-ons-section">
     <h2>Over ons – De grootste cafetaria van Gulpen-Wittem en omstreken</h2>
     <p>
@@ -355,6 +415,15 @@
         <strong>Vragen, reserveren voor een groep of direct een bestelling plaatsen? Bel ons gerust op onderstaand nummer.</strong>
     </p>
 </div>
+        <div class="awards-section">
+    <h2>Awards</h2>
+    <p>Cafetaria Zheng is dit jaar benoemd tot Beste Cafetaria van heel Limburg</p>
+
+    <div class="awards-gallery">
+        <img src="8.jpg" alt="Award 1" class="award-image">
+        <img src="9.jpg" alt="Award 2" class="award-image">
+    </div>
+</div>
         <div class="contact-section">
             <h2>Bezoek Ons</h2>
 
@@ -377,6 +446,9 @@
     </div>
 
     <div class="contact-block">
+        <div class="pickup-note">
+    Geef uw bestelling telefonisch door om binnen 10 minuten bij ons af te halen.
+        </div>
         <div class="info-item">
             <span class="info-icon">📞</span>
             <strong>Telefoon:</strong> 
